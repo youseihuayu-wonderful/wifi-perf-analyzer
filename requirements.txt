@@ -1,0 +1,4 @@
+matplotlib>=3.7
+pytest>=7.0
+# iperf3 (throughput tests) is an optional *system* binary, not a pip package:
+#   macOS: brew install iperf3   |   Linux: apt install iperf3

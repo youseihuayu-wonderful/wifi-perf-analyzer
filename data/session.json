@@ -1,0 +1,188 @@
+{
+  "current_link": {
+    "ssid": "this device",
+    "channel": 48,
+    "band_ghz": 5.0,
+    "width_mhz": 80.0,
+    "rssi_dbm": null,
+    "noise_dbm": -76.0,
+    "phy_mode": "802.11ax"
+  },
+  "neighbours": [
+    {
+      "ssid": "AP-01",
+      "channel": 6,
+      "band_ghz": 2.0,
+      "width_mhz": 20.0,
+      "rssi_dbm": -46.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n/ac/ax"
+    },
+    {
+      "ssid": "AP-02",
+      "channel": 1,
+      "band_ghz": 2.0,
+      "width_mhz": 40.0,
+      "rssi_dbm": -66.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n/ac"
+    },
+    {
+      "ssid": "AP-03",
+      "channel": 48,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -48.0,
+      "noise_dbm": -77.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-04",
+      "channel": 3,
+      "band_ghz": 2.0,
+      "width_mhz": 40.0,
+      "rssi_dbm": -74.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n/ac/ax"
+    },
+    {
+      "ssid": "AP-05",
+      "channel": 124,
+      "band_ghz": 5.0,
+      "width_mhz": 80.0,
+      "rssi_dbm": -84.0,
+      "noise_dbm": -81.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-06",
+      "channel": 44,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -78.0,
+      "noise_dbm": -78.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-07",
+      "channel": 11,
+      "band_ghz": 2.0,
+      "width_mhz": 20.0,
+      "rssi_dbm": -69.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n"
+    },
+    {
+      "ssid": "AP-08",
+      "channel": 36,
+      "band_ghz": 5.0,
+      "width_mhz": 80.0,
+      "rssi_dbm": -74.0,
+      "noise_dbm": -79.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-09",
+      "channel": 40,
+      "band_ghz": 5.0,
+      "width_mhz": 80.0,
+      "rssi_dbm": -78.0,
+      "noise_dbm": -80.0,
+      "phy_mode": "802.11a/n/ac"
+    },
+    {
+      "ssid": "AP-10",
+      "channel": 40,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -78.0,
+      "noise_dbm": -80.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-11",
+      "channel": 48,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -49.0,
+      "noise_dbm": -81.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-12",
+      "channel": 6,
+      "band_ghz": 2.0,
+      "width_mhz": 20.0,
+      "rssi_dbm": -68.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n"
+    },
+    {
+      "ssid": "AP-13",
+      "channel": 48,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -76.0,
+      "noise_dbm": -77.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-14",
+      "channel": 44,
+      "band_ghz": 5.0,
+      "width_mhz": 160.0,
+      "rssi_dbm": -79.0,
+      "noise_dbm": -78.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    },
+    {
+      "ssid": "AP-15",
+      "channel": 149,
+      "band_ghz": 5.0,
+      "width_mhz": 80.0,
+      "rssi_dbm": -80.0,
+      "noise_dbm": -79.0,
+      "phy_mode": "802.11a/n/ac"
+    },
+    {
+      "ssid": "AP-16",
+      "channel": 4,
+      "band_ghz": 2.0,
+      "width_mhz": 20.0,
+      "rssi_dbm": -55.0,
+      "noise_dbm": -73.0,
+      "phy_mode": "802.11b/g/n/ac/ax"
+    },
+    {
+      "ssid": "AP-17",
+      "channel": 153,
+      "band_ghz": 5.0,
+      "width_mhz": 80.0,
+      "rssi_dbm": -71.0,
+      "noise_dbm": -79.0,
+      "phy_mode": "802.11a/n/ac/ax"
+    }
+  ],
+  "neighbour_count": 17,
+  "band_counts": {
+    "2.4GHz": 6,
+    "5GHz": 11
+  },
+  "channel_recommendation_24": {
+    "best_channel": 11,
+    "congestion_dbm": {
+      "1": -59.66,
+      "6": -45.69,
+      "11": -69.0
+    }
+  },
+  "latency": {
+    "target": "192.168.68.1",
+    "count": 20,
+    "loss_pct": 0.0,
+    "rtt_min_ms": 5.748,
+    "rtt_avg_ms": 17.474,
+    "rtt_max_ms": 96.524,
+    "rtt_jitter_ms": 25.093
+  }
+}
